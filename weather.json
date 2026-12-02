@@ -1,3 +1,258 @@
 {
-  "updated": "2026-12-01 10:23"
+  "taipei": [
+    {
+      "tmax": 28,
+      "tmin": 17,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 45
+    },
+    {
+      "tmax": 28,
+      "tmin": 21,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 3
+    },
+    {
+      "tmax": 30,
+      "tmin": 18,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 45
+    },
+    {
+      "tmax": 31,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 45
+    },
+    {
+      "tmax": 31,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 45
+    },
+    {
+      "tmax": 30,
+      "tmin": 21,
+      "rain": 0.6,
+      "rainProb": 16,
+      "wcode": 51
+    },
+    {
+      "tmax": 29,
+      "tmin": 22,
+      "rain": 2.4,
+      "rainProb": 31,
+      "wcode": 51
+    }
+  ],
+  "new_taipei": [
+    {
+      "tmax": 28,
+      "tmin": 18,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 2
+    },
+    {
+      "tmax": 29,
+      "tmin": 21,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 3
+    },
+    {
+      "tmax": 30,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 45
+    },
+    {
+      "tmax": 31,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 45
+    },
+    {
+      "tmax": 31,
+      "tmin": 20,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 2
+    },
+    {
+      "tmax": 30,
+      "tmin": 22,
+      "rain": 0.0,
+      "rainProb": 16,
+      "wcode": 45
+    },
+    {
+      "tmax": 29,
+      "tmin": 22,
+      "rain": 1.5,
+      "rainProb": 31,
+      "wcode": 51
+    }
+  ],
+  "taoyuan": [
+    {
+      "tmax": 27,
+      "tmin": 17,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 45
+    },
+    {
+      "tmax": 30,
+      "tmin": 20,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 2
+    },
+    {
+      "tmax": 30,
+      "tmin": 18,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 45
+    },
+    {
+      "tmax": 31,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 45
+    },
+    {
+      "tmax": 31,
+      "tmin": 21,
+      "rain": 0.0,
+      "rainProb": 14,
+      "wcode": 3
+    },
+    {
+      "tmax": 29,
+      "tmin": 22,
+      "rain": 0.9,
+      "rainProb": 27,
+      "wcode": 51
+    },
+    {
+      "tmax": 30,
+      "tmin": 22,
+      "rain": 4.2,
+      "rainProb": 72,
+      "wcode": 51
+    }
+  ],
+  "hsinchu": [
+    {
+      "tmax": 28,
+      "tmin": 17,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 45
+    },
+    {
+      "tmax": 29,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 3
+    },
+    {
+      "tmax": 27,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 1
+    },
+    {
+      "tmax": 30,
+      "tmin": 19,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 2
+    },
+    {
+      "tmax": 30,
+      "tmin": 21,
+      "rain": 0.3,
+      "rainProb": 13,
+      "wcode": 51
+    },
+    {
+      "tmax": 29,
+      "tmin": 23,
+      "rain": 1.2,
+      "rainProb": 22,
+      "wcode": 51
+    },
+    {
+      "tmax": 29,
+      "tmin": 22,
+      "rain": 2.7,
+      "rainProb": 50,
+      "wcode": 51
+    }
+  ],
+  "miaoli": [
+    {
+      "tmax": 26,
+      "tmin": 18,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 45
+    },
+    {
+      "tmax": 28,
+      "tmin": 18,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 3
+    },
+    {
+      "tmax": 27,
+      "tmin": 20,
+      "rain": 0.0,
+      "rainProb": 0,
+      "wcode": 1
+    },
+    {
+      "tmax": 30,
+      "tmin": 21,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 45
+    },
+    {
+      "tmax": 30,
+      "tmin": 22,
+      "rain": 0.3,
+      "rainProb": 10,
+      "wcode": 51
+    },
+    {
+      "tmax": 28,
+      "tmin": 23,
+      "rain": 0.3,
+      "rainProb": 16,
+      "wcode": 51
+    },
+    {
+      "tmax": 29,
+      "tmin": 22,
+      "rain": 1.2,
+      "rainProb": 35,
+      "wcode": 51
+    }
+  ],
+  "updated": "2026-12-02 17:13"
 }
