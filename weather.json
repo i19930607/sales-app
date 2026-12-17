@@ -1,258 +1,258 @@
 {
   "taipei": [
     {
-      "tmax": 24,
-      "tmin": 17,
-      "rain": 0.0,
-      "rainProb": 2,
-      "wcode": 3
-    },
-    {
       "tmax": 21,
       "tmin": 19,
-      "rain": 2.3,
-      "rainProb": 84,
-      "wcode": 51
+      "rain": 9.1,
+      "rainProb": 86,
+      "wcode": 61
     },
     {
       "tmax": 26,
       "tmin": 19,
-      "rain": 2.7,
-      "rainProb": 82,
-      "wcode": 55
-    },
-    {
-      "tmax": 28,
-      "tmin": 16,
-      "rain": 5.0,
-      "rainProb": 94,
-      "wcode": 55
-    },
-    {
-      "tmax": 16,
-      "tmin": 12,
-      "rain": 5.0,
-      "rainProb": 99,
-      "wcode": 53
-    },
-    {
-      "tmax": 15,
-      "tmin": 11,
-      "rain": 0.0,
-      "rainProb": 31,
-      "wcode": 3
-    },
-    {
-      "tmax": 21,
-      "tmin": 13,
-      "rain": 0.0,
-      "rainProb": 2,
-      "wcode": 3
-    }
-  ],
-  "new_taipei": [
-    {
-      "tmax": 25,
-      "tmin": 18,
-      "rain": 0.0,
-      "rainProb": 2,
-      "wcode": 3
-    },
-    {
-      "tmax": 22,
-      "tmin": 20,
-      "rain": 1.2,
+      "rain": 4.5,
       "rainProb": 84,
-      "wcode": 51
-    },
-    {
-      "tmax": 28,
-      "tmin": 19,
-      "rain": 2.6,
-      "rainProb": 82,
       "wcode": 53
     },
     {
-      "tmax": 28,
+      "tmax": 27,
       "tmin": 16,
-      "rain": 3.6,
-      "rainProb": 94,
-      "wcode": 80
-    },
-    {
-      "tmax": 16,
-      "tmin": 12,
-      "rain": 6.1,
-      "rainProb": 99,
+      "rain": 4.7,
+      "rainProb": 100,
       "wcode": 53
     },
     {
       "tmax": 16,
       "tmin": 12,
-      "rain": 0.3,
-      "rainProb": 31,
-      "wcode": 51
+      "rain": 10.0,
+      "rainProb": 100,
+      "wcode": 61
+    },
+    {
+      "tmax": 16,
+      "tmin": 12,
+      "rain": 0.0,
+      "rainProb": 11,
+      "wcode": 2
     },
     {
       "tmax": 21,
       "tmin": 14,
       "rain": 0.0,
-      "rainProb": 2,
+      "rainProb": 4,
+      "wcode": 3
+    },
+    {
+      "tmax": 23,
+      "tmin": 16,
+      "rain": 0.0,
+      "rainProb": 4,
+      "wcode": 3
+    }
+  ],
+  "new_taipei": [
+    {
+      "tmax": 22,
+      "tmin": 19,
+      "rain": 8.3,
+      "rainProb": 86,
+      "wcode": 55
+    },
+    {
+      "tmax": 27,
+      "tmin": 19,
+      "rain": 3.8,
+      "rainProb": 84,
+      "wcode": 53
+    },
+    {
+      "tmax": 26,
+      "tmin": 16,
+      "rain": 4.9,
+      "rainProb": 100,
+      "wcode": 55
+    },
+    {
+      "tmax": 16,
+      "tmin": 12,
+      "rain": 12.4,
+      "rainProb": 100,
+      "wcode": 81
+    },
+    {
+      "tmax": 16,
+      "tmin": 12,
+      "rain": 0.3,
+      "rainProb": 11,
+      "wcode": 51
+    },
+    {
+      "tmax": 21,
+      "tmin": 15,
+      "rain": 0.0,
+      "rainProb": 4,
+      "wcode": 2
+    },
+    {
+      "tmax": 24,
+      "tmin": 16,
+      "rain": 0.0,
+      "rainProb": 4,
       "wcode": 3
     }
   ],
   "taoyuan": [
     {
-      "tmax": 25,
-      "tmin": 17,
-      "rain": 0.0,
-      "rainProb": 2,
-      "wcode": 3
-    },
-    {
       "tmax": 22,
-      "tmin": 19,
-      "rain": 0.6,
-      "rainProb": 83,
-      "wcode": 51
-    },
-    {
-      "tmax": 28,
-      "tmin": 19,
-      "rain": 4.1,
-      "rainProb": 83,
-      "wcode": 55
+      "tmin": 18,
+      "rain": 10.9,
+      "rainProb": 78,
+      "wcode": 80
     },
     {
       "tmax": 26,
-      "tmin": 16,
-      "rain": 14.5,
-      "rainProb": 100,
+      "tmin": 18,
+      "rain": 11.5,
+      "rainProb": 82,
       "wcode": 81
     },
     {
-      "tmax": 15,
-      "tmin": 12,
+      "tmax": 25,
+      "tmin": 15,
       "rain": 13.1,
       "rainProb": 100,
       "wcode": 80
     },
     {
       "tmax": 15,
+      "tmin": 12,
+      "rain": 23.7,
+      "rainProb": 100,
+      "wcode": 81
+    },
+    {
+      "tmax": 16,
       "tmin": 11,
-      "rain": 0.3,
-      "rainProb": 35,
-      "wcode": 51
+      "rain": 0.0,
+      "rainProb": 10,
+      "wcode": 3
     },
     {
       "tmax": 21,
-      "tmin": 13,
+      "tmin": 14,
       "rain": 0.0,
-      "rainProb": 5,
+      "rainProb": 2,
+      "wcode": 1
+    },
+    {
+      "tmax": 23,
+      "tmin": 16,
+      "rain": 0.0,
+      "rainProb": 4,
       "wcode": 3
     }
   ],
   "hsinchu": [
     {
-      "tmax": 26,
-      "tmin": 17,
-      "rain": 0.0,
-      "rainProb": 4,
-      "wcode": 3
-    },
-    {
       "tmax": 24,
       "tmin": 18,
-      "rain": 0.9,
-      "rainProb": 79,
-      "wcode": 51
+      "rain": 4.5,
+      "rainProb": 71,
+      "wcode": 55
     },
     {
       "tmax": 26,
       "tmin": 19,
-      "rain": 4.2,
-      "rainProb": 67,
-      "wcode": 80
-    },
-    {
-      "tmax": 26,
-      "tmin": 16,
-      "rain": 27.9,
-      "rainProb": 100,
-      "wcode": 81
-    },
-    {
-      "tmax": 16,
-      "tmin": 12,
-      "rain": 18.1,
-      "rainProb": 100,
-      "wcode": 81
-    },
-    {
-      "tmax": 16,
-      "tmin": 12,
-      "rain": 0.0,
-      "rainProb": 24,
-      "wcode": 3
-    },
-    {
-      "tmax": 23,
-      "tmin": 13,
-      "rain": 0.0,
-      "rainProb": 3,
-      "wcode": 3
-    }
-  ],
-  "miaoli": [
-    {
-      "tmax": 24,
-      "tmin": 16,
-      "rain": 0.0,
-      "rainProb": 4,
-      "wcode": 45
-    },
-    {
-      "tmax": 25,
-      "tmin": 17,
-      "rain": 3.3,
-      "rainProb": 59,
-      "wcode": 61
-    },
-    {
-      "tmax": 24,
-      "tmin": 18,
-      "rain": 1.1,
-      "rainProb": 41,
+      "rain": 1.4,
+      "rainProb": 72,
       "wcode": 53
     },
     {
       "tmax": 25,
       "tmin": 16,
-      "rain": 33.3,
-      "rainProb": 98,
-      "wcode": 95
-    },
-    {
-      "tmax": 16,
-      "tmin": 12,
-      "rain": 13.9,
+      "rain": 14.7,
       "rainProb": 100,
       "wcode": 81
     },
     {
       "tmax": 16,
-      "tmin": 10,
+      "tmin": 12,
+      "rain": 21.1,
+      "rainProb": 100,
+      "wcode": 81
+    },
+    {
+      "tmax": 17,
+      "tmin": 12,
       "rain": 0.0,
-      "rainProb": 25,
-      "wcode": 2
+      "rainProb": 8,
+      "wcode": 3
+    },
+    {
+      "tmax": 23,
+      "tmin": 14,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 1
+    },
+    {
+      "tmax": 25,
+      "tmin": 14,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 1
+    }
+  ],
+  "miaoli": [
+    {
+      "tmax": 25,
+      "tmin": 18,
+      "rain": 9.0,
+      "rainProb": 65,
+      "wcode": 80
+    },
+    {
+      "tmax": 25,
+      "tmin": 18,
+      "rain": 4.1,
+      "rainProb": 65,
+      "wcode": 81
+    },
+    {
+      "tmax": 24,
+      "tmin": 15,
+      "rain": 20.5,
+      "rainProb": 100,
+      "wcode": 81
+    },
+    {
+      "tmax": 15,
+      "tmin": 12,
+      "rain": 14.8,
+      "rainProb": 100,
+      "wcode": 81
+    },
+    {
+      "tmax": 17,
+      "tmin": 11,
+      "rain": 0.0,
+      "rainProb": 6,
+      "wcode": 1
     },
     {
       "tmax": 22,
-      "tmin": 12,
+      "tmin": 11,
       "rain": 0.0,
-      "rainProb": 3,
-      "wcode": 2
+      "rainProb": 2,
+      "wcode": 45
+    },
+    {
+      "tmax": 24,
+      "tmin": 13,
+      "rain": 0.0,
+      "rainProb": 2,
+      "wcode": 45
     }
   ],
-  "updated": "2026-12-16 09:41"
+  "updated": "2026-12-17 02:00"
 }
